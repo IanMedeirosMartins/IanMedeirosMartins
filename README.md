@@ -37,7 +37,7 @@ Sou estudante de **Sistemas de Informação** e Técnico em **Análise e Desenvo
 
 Tenho interesse em desenvolvimento de software e tecnologia, buscando evoluir constantemente através de projetos, estudos e experiências práticas.
 
-Atualmente venho desenvolvendo conhecimentos em diferentes áreas da programação, incluindo desenvolvimento web, aplicações, APIs, bancos de dados e programação em Python.
+Atualmente venho desenvolvendo conhecimentos em diferentes áreas da programação, incluindo desenvolvimento web, aplicações, APIs, bancos de dados, programação em Python e estudando sobre modelagem 3D.
 
 Meu objetivo é construir uma carreira sólida na área de tecnologia, sem me limitar a uma única área do desenvolvimento.
 
